@@ -1,0 +1,57 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>pixlib – démo</title>
+<style>
+body{background:#14101a;color:#e6dccf;font:14px system-ui;margin:16px}
+h2{margin:18px 0 6px;font-size:14px;color:#d8a840;font-weight:600}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.cell{background:#241a30;padding:4px;text-align:center;font-size:11px;color:#a69a9c}
+canvas{display:block;image-rendering:pixelated}
+</style>
+<body>
+<script src="pixlib.js"></script>
+<script>
+const {humanoid, quadruped, ITEMS, mix} = PixLib;
+const S = 5;
+function row(title, list){
+  const h=document.createElement('h2'); h.textContent=title; document.body.appendChild(h);
+  const r=document.createElement('div'); r.className='row'; document.body.appendChild(r);
+  list.forEach(([label, spr, flash])=>{ const d=document.createElement('div'); d.className='cell'; d.appendChild(spr.toCanvas(S, flash)); d.append(label); r.appendChild(d); });
+}
+const B = (o)=>Object.assign({legU:8,legL:8,torsoL:13,armU:7,armL:7,headR:5,hipW:5.5,chestW:7.5,limbW:3.2},o);
+
+const knight = { build:B(), colors:{skin:'#e0a878',cloth:'#3f5f9f',pants:'#4a4458',boot:'#5a3a22',steel:'#9fb0c4',plume:'#c8322a',sleeve:'#3f5f9f',cape:'#a02a2a',shield:'#6a7a98',emblem:'#d8a840'},
+  head:'human', headgear:'helm', torso:'armor', weapon:'sword', offhand:'shield', back:['cape'] };
+const mage = { build:B({legU:8,legL:8,torsoL:13,limbW:3}), colors:{skin:'#e0a878',robe:'#5a3a9a',cloth:'#5a3a9a',sleeve:'#5a3a9a',trim:'#d8a840',eye:'#7affc8'},
+  head:'human', headgear:'hood', torso:'robe', weapon:'staff', wcol:{orb:'#5ad8ff'} };
+const rogue = { build:B({limbW:2.9,chestW:6.5}), colors:{skin:'#e0a878',cloth:'#3a6a4a',pants:'#3a3a48',boot:'#4a3020',hair:'#8a4a22',sleeve:'#3a6a4a'},
+  head:'human', headgear:'hair', torso:'armor', weapon:'sword', wcol:{blade:'#d8e0e8',guard:'#8a8a98'} };
+const skeleton = { build:B({limbW:2.2,chestW:5,hipW:4,headR:4.6}), colors:{bone:'#e8dcc0',skin:'#e8dcc0',pants:'#e8dcc0',boot:'#e8dcc0',sleeve:'#e8dcc0',cloth:'#6a3a2a',eye:'#ff5a2a'},
+  head:'skull', torso:'ribs', weapon:'sword', wcol:{blade:'#9a9a8a',guard:'#7a6a3a',grip:'#4a2a1a'} };
+const zombie = { build:B({limbW:3,headR:4.8}), colors:{skin:'#7a9a6a',cloth:'#6a5a4a',pants:'#4a4a5a',boot:'#3a2a20',hair:'#3a3a2a',sleeve:'#6a5a4a'},
+  head:'human', headgear:'hair', torso:'armor', weapon:null };
+const brute = { build:B({legU:8,legL:7,torsoL:12,armU:8,armL:8,headR:4.4,hipW:7,chestW:11,limbW:4.6}), colors:{skin:'#6a9a4a',cloth:'#7a4a2a',pants:'#5a3a2a',boot:'#3a2a1a',sleeve:'#6a9a4a',belt:'#3a2a1a'},
+  head:'orc', torso:'armor', weapon:'club' };
+const demon = { build:B({torsoL:13,armU:8,armL:8,limbW:3.4,chestW:8.5}), colors:{skin:'#c8362a',wing:'#7a1a2e',pants:'#c8362a',boot:'#5a1a1a',sleeve:'#c8362a',horn:'#e8dcc0',tip:'#ff9a2a',eye:'#ffe14a',emblem:'#ffe14a'},
+  head:'demon', headgear:'horns', torso:'bare', weapon:'axe', wcol:{head:'#d8d8e0',wood:'#4a2a1a'}, back:['wings','tail'] };
+// FUSION : le squelette récupère les cornes et les ailes du démon, l'épée et le bouclier du chevalier
+const fusion = JSON.parse(JSON.stringify(skeleton));
+Object.assign(fusion.colors,{wing:'#2a2a5a',horn:'#8ab8ff',eye:'#8ab8ff',steel:'#9fb0c4',plume:'#5a8aff',shield:'#4a4a68',emblem:'#8ab8ff',tip:'#8ab8ff',cape:'#2a2a5a'});
+fusion.gear=['horns']; fusion.back=['wings','cape']; fusion.offhand='shield'; fusion.wcol={blade:'#8ab8ff',guard:'#4a4a68',grip:'#2a2a3a'};
+
+row('Héros : mêmes squelettes, pièces différentes (casque, capuche, cheveux ; épée, bâton)', [
+  ['chevalier',humanoid(knight,'idle0')],['mage',humanoid(mage,'idle0')],['voleur',humanoid(rogue,'idle0')]]);
+row('Monstres (profil, regardent vers la droite : on retourne l’image pour les ennemis)', [
+  ['squelette',humanoid(skeleton,'idle0')],['zombie',humanoid(zombie,'shamble')],['brute',humanoid(brute,'idle0')],['démon',humanoid(demon,'idle0')],
+  ['loup',quadruped({colors:{skin:'#7a7a88',eye:'#ffd23a'}},0)],['loup (variante braise)',quadruped({colors:{skin:'#9a3a2a',eye:'#ffe14a'}},1)]]);
+row('FUSION = on échange des pièces : squelette + cornes + ailes + cape + bouclier', [
+  ['squelette',humanoid(skeleton,'idle0')],['+ pièces du démon / du chevalier',humanoid(fusion,'idle0')],
+  ['même fusion, couleur « givre »',(()=>{const f=JSON.parse(JSON.stringify(fusion));f.colors.bone='#cfe8f4';f.colors.skin=f.colors.pants=f.colors.sleeve=f.colors.boot='#cfe8f4';return humanoid(f,'idle0')})()]]);
+row('Animation d’attaque du chevalier : on re-calcule le squelette, rien n’est une image fixe', ['idle0','windup','strike','follow','hit'].map(p=>[p,humanoid(knight,p),p==='hit'?.5:0]));
+row('Marche du squelette (3 poses)', ['walk0','walk1','walk2'].map(p=>[p,humanoid(skeleton,p)]));
+row('Objets : mêmes outils, variantes par simple changement de couleur', [
+  ['épée acier',ITEMS.sword()],['épée de feu',ITEMS.sword({blade:'#ff9a3a',guard:'#7a2a1a'})],['épée de givre',ITEMS.sword({blade:'#9ae8ff',guard:'#3a5a8a'})],
+  ['hache',ITEMS.axe()],['bâton',ITEMS.staff()],['bâton de feu',ITEMS.staff({orb:'#ff6a2a'})],['massue',ITEMS.club()],
+  ['potion',ITEMS.potion()],['élixir',ITEMS.potion({liq:'#4ad86a'})],['bouclier',ITEMS.shield()],['parchemin',ITEMS.scroll()]].map(([l,s])=>[l,s]));
+</script>
+</body>
