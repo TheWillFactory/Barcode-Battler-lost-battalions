@@ -53,7 +53,7 @@
       o = o || {};
       if (o.dim) base = mix(base, OUT, o.dim);
       const r = ramp(base);
-      if (o.outline !== false) m.each((x, y, on) => {
+      if (o.outline !== false && !o.noRing) m.each((x, y, on) => {
         if (!on && (m.get(x - 1, y) || m.get(x + 1, y) || m.get(x, y - 1) || m.get(x, y + 1))) this.put(x, y, o.outCol || OUT);
       });
       m.each((x, y, on) => {
@@ -61,11 +61,13 @@
         let c = r.b;
         if (o.flat) c = r.b;
         else if (!m.get(x - 1, y) || !m.get(x, y - 1)) c = r.l;
-        else if (!m.get(x + 1, y) || !m.get(x, y + 1) || (!m.get(x + 2, y + 1) && !m.get(x + 1, y + 2))) c = r.s;
+        else if (!m.get(x + 1, y) || !m.get(x, y + 1) || (!m.get(x + 2, y + 1) && !m.get(x + 1, y + 2)) || (o.deep && (!m.get(x + 2, y) || !m.get(x + 1, y + 1) || !m.get(x, y + 2)))) c = r.s;
         this.put(x, y, c);
       });
       return this;
     }
+    ring(m, col) { m.each((x, y, on) => { if (!on && (m.get(x - 1, y) || m.get(x + 1, y) || m.get(x, y - 1) || m.get(x, y + 1))) this.put(x, y, col || OUT); }); return this; }
+    line(x1, y1, x2, y2, col) { x1 = Math.round(x1); y1 = Math.round(y1); x2 = Math.round(x2); y2 = Math.round(y2); const dx = Math.abs(x2 - x1), dy = -Math.abs(y2 - y1), sx = x1 < x2 ? 1 : -1, sy = y1 < y2 ? 1 : -1; let e = dx + dy; for (;;) { this.put(x1, y1, col); if (x1 === x2 && y1 === y2) break; const e2 = 2 * e; if (e2 >= dy) { e += dy; x1 += sx; } if (e2 <= dx) { e += dx; y1 += sy; } } return this; }
     // raccourcis
     ell(cx, cy, rx, ry, col, o) { return this.commit(this.M().ellipse(cx, cy, rx, ry), col, o); }
     cap(x1, y1, x2, y2, w1, w2, col, o) { return this.commit(this.M().capsule(x1, y1, x2, y2, w1, w2), col, o); }

@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>heroes</title>
+<style>body{background:#14101a;color:#e6dccf;font:13px system-ui;margin:12px}h2{margin:14px 0 6px;font-size:13px;color:#d8a840}.row{display:flex;gap:8px;flex-wrap:wrap}.cell{background:#2a1f36;padding:4px;text-align:center;color:#a69a9c;font-size:11px}canvas{display:block;image-rendering:pixelated}</style>
+<body><script src="pixlib.js"></script><script src="heroes.js"></script><script>
+const {hero,barbarian,witch,warlord}=Heroes;const S=4;
+function row(t,l){const h=document.createElement('h2');h.textContent=t;document.body.appendChild(h);const r=document.createElement('div');r.className='row';document.body.appendChild(r);
+ l.forEach(([n,s])=>{const d=document.createElement('div');d.className='cell';d.appendChild(s.toCanvas(S,s.flash));d.append(n);r.appendChild(d)})}
+row('Trois champions',[['Barbare',hero(barbarian,'idle0')],['Sorcière',hero(witch,'idle0')],['Seigneur de guerre',hero(warlord,'idle0')]]);
+for(const [n,d] of [['Barbare',barbarian],['Seigneur de guerre',warlord]]) row('Animation '+n,['idle0','idle1','windup','strike','follow','hit'].map(p=>[p,hero(d,p)]));
+row('Animation Sorcière',['idle0','idle1','windup','strike','hit'].map(p=>[p,hero(witch,p)]));
+</script>
