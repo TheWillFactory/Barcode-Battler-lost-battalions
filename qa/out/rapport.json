@@ -1,0 +1,4758 @@
+{
+ "avant": {
+  "parfaits": 2,
+  "defauts": {
+   "raccord": 1254,
+   "couche": 155,
+   "anatomie": 366
+  }
+ },
+ "apres": {
+  "parfaits": 474,
+  "defauts": {
+   "couche": 76,
+   "anatomie": 32,
+   "raccord": 41
+  }
+ },
+ "n": 600,
+ "rig_entrees": 4376,
+ "pires": [
+  {
+   "id": "val1",
+   "fails": [
+    "couche : armR caché à 66 % par les couches du dessus",
+    "couche : pauL caché à 23 % par les couches du dessus",
+    "couche : pauR caché à 21 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 239,
+      "ratio": 0.165283540802213
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 213,
+      "ratio": 0.14843205574912893
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1459,
+      "ratio": 0.5210714285714285
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 725,
+      "ratio": 0.5215827338129496
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 734,
+      "ratio": 0.5365497076023392
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 206,
+      "ratio": 0.04618834080717489
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 69,
+      "ratio": 0.0456953642384106
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 167,
+      "ratio": 0.28209459459459457
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 171,
+      "ratio": 0.28595317725752506
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 90,
+      "ratio": 0.15544041450777202
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 81,
+      "ratio": 0.140625
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 857,
+      "ratio": 0.502050380785003
+     }
+    },
+    "vis": {
+     "back": 0.48772727272727273,
+     "armL": 0.6514522821576764,
+     "armR": 0.34146341463414637,
+     "legs": 0.40535714285714286,
+     "bootL": 0.9899280575539569,
+     "bootR": 1,
+     "torso": 0.8197309417040358,
+     "face": 0.423841059602649,
+     "weapon": 0.8036998972250771,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.7652027027027027,
+     "pauR": 0.7892976588628763,
+     "hair": 0.9947275922671354,
+     "hornL": 1,
+     "hornR": 1
+    },
+    "H": 209,
+    "top": 0,
+    "bot": 208,
+    "headRatio": 0.19617224880382775,
+    "legRatio": 0.4449760765550239,
+    "torsoRatio": 0.3684210526315789,
+    "handY": 131,
+    "handRel": 1.103896103896104,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -1,
+    "neckOff": 0.11123456790123498,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9869402985074627,
+    "seamBad": 0.009944751381215469,
+    "seamN": 905
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_ma",
+     8
+    ],
+    "legs": [
+     "legs2",
+     2
+    ],
+    "arm": 14,
+    "face": [
+     "f_de",
+     6
+    ]
+   }
+  },
+  {
+   "id": "val12",
+   "fails": [
+    "couche : hair caché à 95 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 181,
+      "ratio": 0.13279530447542187
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 200,
+      "ratio": 0.14587892049598833
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1523,
+      "ratio": 0.351407475772958
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 761,
+      "ratio": 0.6831238779174147
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 782,
+      "ratio": 0.7083333333333334
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 205,
+      "ratio": 0.043822146216331764
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 177,
+      "ratio": 0.12464788732394366
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 80,
+      "ratio": 0.14311270125223613
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 80,
+      "ratio": 0.1423487544483986
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 756,
+      "ratio": 0.9379652605459057
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1037,
+      "ratio": 0.46753832281334534
+     }
+    },
+    "vis": {
+     "armL": 0.8085106382978723,
+     "armR": 0.7097009482129832,
+     "legs": 0.6012921089063221,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.824497648567764,
+     "face": 0.23943661971830985,
+     "weapon": 0.8399089529590288,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.05334987593052109,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.20192307692307693,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3894230769230769,
+    "handY": 130.5,
+    "handRel": 1.0925925925925926,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -2,
+    "neckOff": -0.22222222222222854,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0.0015384615384615385,
+    "seamN": 650
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     14
+    ],
+    "legs": [
+     "legs2",
+     6
+    ],
+    "arm": 1,
+    "face": [
+     "f_hm",
+     1
+    ]
+   }
+  },
+  {
+   "id": "val15",
+   "fails": [
+    "anatomie : bras attachés trop haut (-7 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 95,
+      "ratio": 0.06969919295671313
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 109,
+      "ratio": 0.07950401167031364
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1307,
+      "ratio": 0.30261634637647605
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 658,
+      "ratio": 0.5906642728904847
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 669,
+      "ratio": 0.6059782608695652
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 213,
+      "ratio": 0.047354379724321924
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 163,
+      "ratio": 0.09582598471487361
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 717,
+      "ratio": 0.9227799227799228
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 59,
+      "ratio": 0.14713216957605985
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 69,
+      "ratio": 0.17037037037037037
+     }
+    },
+    "vis": {
+     "armL": 0.8870139398385913,
+     "armR": 0.7636761487964989,
+     "legs": 0.6355637879138689,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.8043574922187638,
+     "face": 1,
+     "belt": 1,
+     "weapon": 0.8212835093419983,
+     "handL": 1,
+     "handR": 1
+    },
+    "H": 198,
+    "top": 11,
+    "bot": 208,
+    "headRatio": 0.1919191919191919,
+    "legRatio": 0.4696969696969697,
+    "torsoRatio": 0.4090909090909091,
+    "handY": 127.5,
+    "handRel": 1.0555555555555556,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -7,
+    "neckOff": -0.27676484338475404,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9879912663755459,
+    "seamBad": 0.06320541760722348,
+    "seamN": 443
+   },
+   "P": {
+    "race": "dwarf",
+    "torso": [
+     "t_fc",
+     7
+    ],
+    "legs": [
+     "legs2",
+     15
+    ],
+    "arm": 1,
+    "face": [
+     "f_dw",
+     8
+    ]
+   }
+  },
+  {
+   "id": "val19",
+   "fails": [
+    "anatomie : bras attachés trop haut (-10 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 125,
+      "ratio": 0.08080155138978669
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 121,
+      "ratio": 0.07692307692307693
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1602,
+      "ratio": 0.42937550254623424
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 813,
+      "ratio": 0.5899854862119013
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 789,
+      "ratio": 0.5680345572354212
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 240,
+      "ratio": 0.05967180507210343
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 102,
+      "ratio": 0.06521739130434782
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 144,
+      "ratio": 0.1991701244813278
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 165,
+      "ratio": 0.22916666666666666
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 85,
+      "ratio": 0.166015625
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 78,
+      "ratio": 0.15445544554455445
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1013,
+      "ratio": 0.6191931540342298
+     }
+    },
+    "vis": {
+     "armL": 0.7149321266968326,
+     "armR": 0.673871582962492,
+     "legs": 0.5062985794693112,
+     "bootL": 0.9709724238026125,
+     "bootR": 1,
+     "torso": 0.8359025360517156,
+     "face": 0.3375959079283887,
+     "weapon": 0.7911318553092183,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.8506224066390041,
+     "pauR": 0.9805555555555555,
+     "hair": 1
+    },
+    "H": 205,
+    "top": 4,
+    "bot": 208,
+    "headRatio": 0.2,
+    "legRatio": 0.45365853658536587,
+    "torsoRatio": 0.3804878048780488,
+    "handY": 131.5,
+    "handRel": 1.108974358974359,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -10,
+    "neckOff": 0.610333863275045,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 746
+   },
+   "P": {
+    "race": "orc",
+    "torso": [
+     "t_fc",
+     2
+    ],
+    "legs": [
+     "legs",
+     9
+    ],
+    "arm": 9,
+    "face": [
+     "f_or",
+     13
+    ]
+   }
+  },
+  {
+   "id": "val21",
+   "fails": [
+    "couche : armR caché à 71 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 308,
+      "ratio": 0.2128541810642709
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 274,
+      "ratio": 0.1914744933612858
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1429,
+      "ratio": 0.5103571428571428
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 712,
+      "ratio": 0.5197080291970803
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 717,
+      "ratio": 0.5272058823529412
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 191,
+      "ratio": 0.041730391085864106
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 37,
+      "ratio": 0.024949426837491573
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 494,
+      "ratio": 0.9629629629629629
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 201,
+      "ratio": 0.27052489905787347
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 228,
+      "ratio": 0.30978260869565216
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 91,
+      "ratio": 0.14152410575427682
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 94,
+      "ratio": 0.14873417721518986
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1122,
+      "ratio": 0.5494613124387855
+     }
+    },
+    "vis": {
+     "armL": 0.5998617829993089,
+     "armR": 0.2914046121593291,
+     "legs": 0.4157142857142857,
+     "bootL": 0.9613138686131387,
+     "bootR": 1,
+     "torso": 0.7493991697618527,
+     "face": 0.24342548887390425,
+     "belt": 1,
+     "weapon": 0.7746478873239436,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "helm": 1
+    },
+    "H": 207,
+    "top": 2,
+    "bot": 208,
+    "headRatio": 0.19806763285024154,
+    "legRatio": 0.4492753623188406,
+    "torsoRatio": 0.3719806763285024,
+    "handY": 132,
+    "handRel": 1.1168831168831168,
+    "asymX": 1.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.4519230769230802,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 817
+   },
+   "P": {
+    "race": "elf",
+    "torso": [
+     "t_ma",
+     9
+    ],
+    "legs": [
+     "legs2",
+     2
+    ],
+    "arm": 4,
+    "face": [
+     "f_el",
+     3
+    ]
+   }
+  },
+  {
+   "id": "val23",
+   "fails": [
+    "anatomie : tête décentrée de -6.2 px par rapport au cou"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 135,
+      "ratio": 0.10646687697160884
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 134,
+      "ratio": 0.10694333599361533
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1303,
+      "ratio": 0.44745879120879123
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 647,
+      "ratio": 0.4695210449927431
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 656,
+      "ratio": 0.4722822174226062
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 207,
+      "ratio": 0.04474708171206226
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 175,
+      "ratio": 0.12093987560469938
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 64,
+      "ratio": 0.1461187214611872
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 69,
+      "ratio": 0.15575620767494355
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1056,
+      "ratio": 0.5680473372781065
+     }
+    },
+    "vis": {
+     "armL": 0.8430599369085173,
+     "armR": 0.6400638467677574,
+     "legs": 0.40865384615384615,
+     "bootL": 0.9709724238026125,
+     "bootR": 0.9172066234701224,
+     "torso": 0.8504107220060527,
+     "face": 0.27021423635107117,
+     "weapon": 0.8881955278211129,
+     "handL": 1,
+     "handR": 1,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.20297029702970298,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.40594059405940597,
+    "handY": 127.5,
+    "handRel": 1.0548780487804879,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -5,
+    "neckOff": -6.194446660815444,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 688
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_fc",
+     12
+    ],
+    "legs": [
+     "legs2",
+     10
+    ],
+    "arm": 0,
+    "face": [
+     "f_hf",
+     10
+    ]
+   }
+  },
+  {
+   "id": "val32",
+   "fails": [
+    "couche : hair caché à 48 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 182,
+      "ratio": 0.1320754716981132
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 204,
+      "ratio": 0.14814814814814814
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 659,
+      "ratio": 0.1525816161148414
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 320,
+      "ratio": 0.40302267002518893
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 342,
+      "ratio": 0.4275
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 206,
+      "ratio": 0.04134055789684929
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 232,
+      "ratio": 0.15912208504801098
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 497,
+      "ratio": 0.9688109161793372
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 70,
+      "ratio": 0.1511879049676026
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 71,
+      "ratio": 0.1517094017094017
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 920,
+      "ratio": 0.4885820499203399
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 834,
+      "ratio": 0.7630375114364135
+     }
+    },
+    "vis": {
+     "cape": 0.18109726492960027,
+     "armL": 0.8171262699564587,
+     "armR": 0.7247639796659404,
+     "legs": 0.7962491317434591,
+     "bootL": 0.964735516372796,
+     "bootR": 1,
+     "torso": 0.7387116195063215,
+     "face": 0.3093278463648834,
+     "belt": 1,
+     "weapon": 0.8043694141012909,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.5172596919808816,
+     "helm": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.40594059405940597,
+    "handY": 128.5,
+    "handRel": 1.0670731707317074,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": 0.11788617886179509,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 1278
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     3
+    ],
+    "legs": [
+     "legs2",
+     15
+    ],
+    "arm": 2,
+    "face": [
+     "f_hm",
+     11
+    ]
+   }
+  },
+  {
+   "id": "val41",
+   "fails": [
+    "couche : armR caché à 69 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 308,
+      "ratio": 0.2128541810642709
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 274,
+      "ratio": 0.1914744933612858
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1667,
+      "ratio": 0.42138523761375124
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 844,
+      "ratio": 0.6160583941605839
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 871,
+      "ratio": 0.6404411764705882
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 219,
+      "ratio": 0.047847935328818
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 37,
+      "ratio": 0.024568393094289508
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 204,
+      "ratio": 0.35602094240837695
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 229,
+      "ratio": 0.4010507880910683
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 108,
+      "ratio": 0.16338880484114976
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 106,
+      "ratio": 0.16084977238239756
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1126,
+      "ratio": 0.7918424753867792
+     }
+    },
+    "vis": {
+     "armL": 0.6095369730476848,
+     "armR": 0.3074772886093641,
+     "legs": 0.5232558139534884,
+     "bootL": 0.9613138686131387,
+     "bootR": 1,
+     "torso": 0.8558007428446581,
+     "face": 0.25232403718459495,
+     "weapon": 0.8299050632911392,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "helm": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.19902912621359223,
+    "legRatio": 0.45145631067961167,
+    "torsoRatio": 0.3737864077669903,
+    "handY": 132,
+    "handRel": 1.1168831168831168,
+    "asymX": 1.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.05068850902183897,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 822
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_ma",
+     9
+    ],
+    "legs": [
+     "legs",
+     15
+    ],
+    "arm": 4,
+    "face": [
+     "f_de",
+     3
+    ]
+   }
+  },
+  {
+   "id": "val42",
+   "fails": [
+    "anatomie : bras attachés trop haut (-7 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 95,
+      "ratio": 0.06969919295671313
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 109,
+      "ratio": 0.07950401167031364
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1322,
+      "ratio": 0.275531471446436
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 682,
+      "ratio": 0.8167664670658683
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 688,
+      "ratio": 0.8210023866348448
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 217,
+      "ratio": 0.04824366385060027
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 163,
+      "ratio": 0.09690844233055886
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 73,
+      "ratio": 0.16666666666666666
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.1670428893905192
+     }
+    },
+    "vis": {
+     "armL": 0.8767424798239178,
+     "armR": 0.7541940189642596,
+     "legs": 0.6792413505627345,
+     "bootL": 0.9425149700598803,
+     "bootR": 1,
+     "torso": 0.9637616718541574,
+     "face": 1,
+     "weapon": 0.8751705320600273,
+     "handL": 1,
+     "handR": 1
+    },
+    "H": 198,
+    "top": 11,
+    "bot": 208,
+    "headRatio": 0.1919191919191919,
+    "legRatio": 0.47474747474747475,
+    "torsoRatio": 0.4090909090909091,
+    "handY": 127.5,
+    "handRel": 1.0555555555555556,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -7,
+    "neckOff": -0.47321283178635554,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9953970080552359,
+    "seamBad": 0.0790273556231003,
+    "seamN": 329
+   },
+   "P": {
+    "race": "dwarf",
+    "torso": [
+     "t_fc",
+     7
+    ],
+    "legs": [
+     "legs2",
+     5
+    ],
+    "arm": 1,
+    "face": [
+     "f_dw",
+     13
+    ]
+   }
+  },
+  {
+   "id": "val45",
+   "fails": [
+    "raccord : beard effleure à peine face (19.6 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 232,
+      "ratio": 0.14996767937944408
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 229,
+      "ratio": 0.1455816910362365
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1523,
+      "ratio": 0.351407475772958
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 761,
+      "ratio": 0.6831238779174147
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 782,
+      "ratio": 0.7083333333333334
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 204,
+      "ratio": 0.043220338983050846
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 195,
+      "ratio": 0.13732394366197184
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 937,
+      "ratio": 0.745425616547335
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 63,
+      "ratio": 0.1571072319201995
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 61,
+      "ratio": 0.1506172839506173
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 847,
+      "ratio": 0.8944033790918691
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 174,
+      "ratio": 0.19616685456595265
+     }
+    },
+    "vis": {
+     "armL": 0.8093083387201034,
+     "armR": 0.7495232040686586,
+     "legs": 0.5376095985233041,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.6122881355932204,
+     "face": 0.321830985915493,
+     "belt": 1,
+     "weapon": 0.8486692015209125,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.9064261555806088,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.40594059405940597,
+    "handY": 130.5,
+    "handRel": 1.0914634146341464,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": -0.42405063291138845,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 963
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     7
+    ],
+    "legs": [
+     "legs2",
+     6
+    ],
+    "arm": 9,
+    "face": [
+     "f_hm",
+     10
+    ]
+   }
+  },
+  {
+   "id": "val51",
+   "fails": [
+    "couche : armR caché à 68 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 192,
+      "ratio": 0.1326883206634416
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 168,
+      "ratio": 0.11740041928721175
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1459,
+      "ratio": 0.5210714285714285
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 725,
+      "ratio": 0.5215827338129496
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 734,
+      "ratio": 0.5365497076023392
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 167,
+      "ratio": 0.041687468796804794
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 124,
+      "ratio": 0.09198813056379822
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 196,
+      "ratio": 0.34205933682373474
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 206,
+      "ratio": 0.3607705779334501
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 90,
+      "ratio": 0.15228426395939088
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 88,
+      "ratio": 0.14691151919866444
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1082,
+      "ratio": 0.4538590604026846
+     }
+    },
+    "vis": {
+     "armL": 0.6848652384243262,
+     "armR": 0.3172606568832984,
+     "legs": 0.41928571428571426,
+     "bootL": 0.9899280575539569,
+     "bootR": 1,
+     "torso": 0.7980529206190714,
+     "face": 0.19732937685459942,
+     "weapon": 0.8577013291634089,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.9982547993019197,
+     "pauR": 1,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.1971153846153846,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.38461538461538464,
+    "handY": 134,
+    "handRel": 1.1375,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 1,
+    "neckOff": -0.4366210045662058,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 580
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_fa",
+     2
+    ],
+    "legs": [
+     "legs2",
+     2
+    ],
+    "arm": 4,
+    "face": [
+     "f_hf",
+     14
+    ]
+   }
+  },
+  {
+   "id": "val52",
+   "fails": [
+    "couche : hair caché à 83 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 247,
+      "ratio": 0.15966386554621848
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 250,
+      "ratio": 0.1589319771137953
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1999,
+      "ratio": 0.4612367328103369
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 998,
+      "ratio": 0.7537764350453172
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 1029,
+      "ratio": 0.7777777777777778
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 204,
+      "ratio": 0.040939193257074055
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 237,
+      "ratio": 0.16013513513513514
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 70,
+      "ratio": 0.1598173515981735
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 69,
+      "ratio": 0.15575620767494355
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1025,
+      "ratio": 0.549009105516872
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1056,
+      "ratio": 0.47610459873760147
+     }
+    },
+    "vis": {
+     "armL": 0.7950872656755009,
+     "armR": 0.7329942784488239,
+     "legs": 0.49169358560221504,
+     "bootL": 0.9788519637462235,
+     "bootR": 1,
+     "torso": 0.8199879590608068,
+     "face": 0.24256756756756756,
+     "weapon": 0.8625550660792951,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.1697911087305838,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.1971153846153846,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3942307692307692,
+    "handY": 131.5,
+    "handRel": 1.103658536585366,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": 0.11788617886179509,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 773
+   },
+   "P": {
+    "race": "elf",
+    "torso": [
+     "t_mc",
+     3
+    ],
+    "legs": [
+     "legs2",
+     6
+    ],
+    "arm": 9,
+    "face": [
+     "f_el",
+     7
+    ]
+   }
+  },
+  {
+   "id": "val60",
+   "fails": [
+    "raccord : face effleure à peine torso (1.7 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 308,
+      "ratio": 0.2128541810642709
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 266,
+      "ratio": 0.18588399720475193
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1793,
+      "ratio": 0.48237826203927897
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 879,
+      "ratio": 0.6323741007194245
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 914,
+      "ratio": 0.6681286549707602
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 221,
+      "ratio": 0.047363909129875696
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 24,
+      "ratio": 0.016540317022742935
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 908,
+      "ratio": 0.7281475541299118
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 108,
+      "ratio": 0.16338880484114976
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 106,
+      "ratio": 0.16084977238239756
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 925,
+      "ratio": 0.5068493150684932
+     }
+    },
+    "vis": {
+     "armL": 0.7125086385625432,
+     "armR": 0.5345911949685535,
+     "legs": 0.4035512510088781,
+     "bootL": 0.9899280575539569,
+     "bootR": 1,
+     "torso": 0.6620231461637377,
+     "face": 0.36250861474844936,
+     "belt": 1,
+     "weapon": 0.8131212723658051,
+     "handL": 1,
+     "handR": 1,
+     "helm": 1
+    },
+    "H": 203,
+    "top": 6,
+    "bot": 208,
+    "headRatio": 0.19704433497536947,
+    "legRatio": 0.458128078817734,
+    "torsoRatio": 0.4039408866995074,
+    "handY": 124,
+    "handRel": 1.0121951219512195,
+    "asymX": 1.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.10699062233589984,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 842
+   },
+   "P": {
+    "race": "elf",
+    "torso": [
+     "t_ma",
+     10
+    ],
+    "legs": [
+     "legs",
+     3
+    ],
+    "arm": 4,
+    "face": [
+     "f_el",
+     4
+    ]
+   }
+  },
+  {
+   "id": "val65",
+   "fails": [
+    "raccord : beard effleure à peine face (19.6 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 366,
+      "ratio": 0.2365869424692954
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 316,
+      "ratio": 0.20089001907183726
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1397,
+      "ratio": 0.2895336787564767
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 711,
+      "ratio": 0.8181818181818182
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 712,
+      "ratio": 0.817451205510907
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 178,
+      "ratio": 0.03377609108159393
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 212,
+      "ratio": 0.14929577464788732
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 70,
+      "ratio": 0.1598173515981735
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 69,
+      "ratio": 0.15575620767494355
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 955,
+      "ratio": 0.5050237969328397
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 174,
+      "ratio": 0.19616685456595265
+     }
+    },
+    "vis": {
+     "armL": 0.718164188752424,
+     "armR": 0.684043229497775,
+     "legs": 0.6735751295336787,
+     "bootL": 0.9700805523590333,
+     "bootR": 1,
+     "torso": 0.7927893738140418,
+     "face": 0.24084507042253522,
+     "weapon": 0.8353156450137237,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.7046223224351748,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.400990099009901,
+    "handY": 131.5,
+    "handRel": 1.1049382716049383,
+    "asymX": 2,
+    "asymY": 0,
+    "shoulderGap": 0,
+    "neckOff": -0.5,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 849
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     15
+    ],
+    "legs": [
+     "legs",
+     6
+    ],
+    "arm": 9,
+    "face": [
+     "f_hm",
+     10
+    ]
+   }
+  },
+  {
+   "id": "val68",
+   "fails": [
+    "couche : hair caché à 86 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 151,
+      "ratio": 0.1107850330154072
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 175,
+      "ratio": 0.1276440554339898
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1485,
+      "ratio": 0.5016891891891891
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 749,
+      "ratio": 0.5527675276752767
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 736,
+      "ratio": 0.5317919075144508
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 168,
+      "ratio": 0.03740814963259853
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 165,
+      "ratio": 0.10970744680851063
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 279,
+      "ratio": 0.40086206896551724
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 273,
+      "ratio": 0.3922413793103448
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 70,
+      "ratio": 0.1511879049676026
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 79,
+      "ratio": 0.16880341880341881
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1050,
+      "ratio": 0.5552617662612375
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1080,
+      "ratio": 0.48692515779981965
+     }
+    },
+    "vis": {
+     "back": 0.5231818181818182,
+     "armL": 0.7013939838591343,
+     "armR": 0.4726477024070022,
+     "legs": 0.44155405405405407,
+     "bootL": 0.9867158671586715,
+     "bootR": 1,
+     "torso": 0.7196615453128479,
+     "face": 0.22805851063829788,
+     "weapon": 0.7759336099585062,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.8591954022988506,
+     "pauR": 0.8074712643678161,
+     "hair": 0.1417239555790587,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.1971153846153846,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3894230769230769,
+    "handY": 128.5,
+    "handRel": 1.0679012345679013,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": 0.1790123456790127,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 982
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_mc",
+     13
+    ],
+    "legs": [
+     "legs2",
+     1
+    ],
+    "arm": 1,
+    "face": [
+     "f_de",
+     1
+    ]
+   }
+  },
+  {
+   "id": "val72",
+   "fails": [
+    "couche : hair caché à 83 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 248,
+      "ratio": 0.1603102779573368
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 244,
+      "ratio": 0.1551176096630642
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 2050,
+      "ratio": 0.5141710559317783
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 1040,
+      "ratio": 0.7854984894259819
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 1038,
+      "ratio": 0.7845804988662132
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 211,
+      "ratio": 0.04510474561778538
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 177,
+      "ratio": 0.12473572938689217
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 71,
+      "ratio": 0.15334773218142547
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.1581196581196581
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 846,
+      "ratio": 0.8933474128827877
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1029,
+      "ratio": 0.5390256678889471
+     }
+    },
+    "vis": {
+     "armL": 0.7937944408532643,
+     "armR": 0.7412587412587412,
+     "legs": 0.4329069475796338,
+     "bootL": 0.9788519637462235,
+     "bootR": 1,
+     "torso": 0.9121419410004276,
+     "face": 0.2029598308668076,
+     "weapon": 0.8137164040778498,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.17212249208025343,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.20192307692307693,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3894230769230769,
+    "handY": 132.5,
+    "handRel": 1.117283950617284,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -2,
+    "neckOff": -0.22222222222222854,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0.011577424023154847,
+    "seamN": 691
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     14
+    ],
+    "legs": [
+     "legs2",
+     7
+    ],
+    "arm": 9,
+    "face": [
+     "f_hm",
+     6
+    ]
+   }
+  },
+  {
+   "id": "val76",
+   "fails": [
+    "raccord : beard effleure à peine face (19.4 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 258,
+      "ratio": 0.1643312101910828
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 230,
+      "ratio": 0.14584654407102093
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1555,
+      "ratio": 0.418348130212537
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 754,
+      "ratio": 0.6046511627906976
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 801,
+      "ratio": 0.6491085899513777
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 217,
+      "ratio": 0.047619047619047616
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 57,
+      "ratio": 0.04008438818565401
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 931,
+      "ratio": 0.7406523468575974
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 225,
+      "ratio": 0.3028263795423957
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 225,
+      "ratio": 0.30570652173913043
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 77,
+      "ratio": 0.13848920863309352
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 89,
+      "ratio": 0.16036036036036036
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 704,
+      "ratio": 0.9578231292517007
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 172,
+      "ratio": 0.1939120631341601
+     }
+    },
+    "vis": {
+     "armL": 0.6745222929936305,
+     "armR": 0.5998731769181991,
+     "legs": 0.4417541027710519,
+     "bootL": 0.9815557337610264,
+     "bootR": 1,
+     "torso": 0.532148343208251,
+     "face": 0.3952180028129395,
+     "belt": 1,
+     "weapon": 0.8765254845656856,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "beard": 0.9819616685456595,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.3811881188118812,
+    "handY": 137,
+    "handRel": 1.1818181818181819,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.1863659147869754,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 1029
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     13
+    ],
+    "legs": [
+     "legs",
+     3
+    ],
+    "arm": 13,
+    "face": [
+     "f_hm",
+     2
+    ]
+   }
+  },
+  {
+   "id": "val78",
+   "fails": [
+    "couche : hair caché à 44 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 177,
+      "ratio": 0.14688796680497926
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 175,
+      "ratio": 0.14571190674437967
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1937,
+      "ratio": 0.4642857142857143
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 981,
+      "ratio": 0.7057553956834532
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 993,
+      "ratio": 0.7118279569892473
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 189,
+      "ratio": 0.043121149897330596
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 116,
+      "ratio": 0.07790463398253862
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 864,
+      "ratio": 0.6928628708901363
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 73,
+      "ratio": 0.13799621928166353
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.14258188824662812
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1139,
+      "ratio": 0.46132037262049413
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 846,
+      "ratio": 0.7740164684354987
+     }
+    },
+    "vis": {
+     "back": 0.4640909090909091,
+     "armL": 0.7925311203319502,
+     "armR": 0.6319733555370525,
+     "legs": 0.43000958772770853,
+     "bootL": 0.9683453237410072,
+     "bootR": 1,
+     "torso": 0.6787588409765001,
+     "face": 0.22498321020819342,
+     "belt": 1,
+     "weapon": 0.7700865265760197,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.5637910085054678,
+     "helm": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.19902912621359223,
+    "legRatio": 0.45145631067961167,
+    "torsoRatio": 0.38349514563106796,
+    "handY": 127.5,
+    "handRel": 1.0569620253164558,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.11309392670926854,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 1344
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_fc",
+     13
+    ],
+    "legs": [
+     "legs",
+     5
+    ],
+    "arm": 11,
+    "face": [
+     "f_de",
+     15
+    ]
+   }
+  },
+  {
+   "id": "val79",
+   "fails": [
+    "couche : pauR caché à 33 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 132,
+      "ratio": 0.10954356846473029
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 125,
+      "ratio": 0.10407993338884262
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1743,
+      "ratio": 0.4753204254158713
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 866,
+      "ratio": 0.6230215827338129
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 880,
+      "ratio": 0.6308243727598566
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 243,
+      "ratio": 0.05443548387096774
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 120,
+      "ratio": 0.08895478131949593
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 148,
+      "ratio": 0.23604465709728867
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 146,
+      "ratio": 0.23174603174603176
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 83,
+      "ratio": 0.162109375
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 73,
+      "ratio": 0.14455445544554454
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1003,
+      "ratio": 0.3802122820318423
+     }
+    },
+    "vis": {
+     "cape": 0.2907170650361312,
+     "armL": 0.6282157676348548,
+     "armR": 0.5403830141548709,
+     "legs": 0.4584128715571312,
+     "bootL": 0.9683453237410072,
+     "bootR": 1,
+     "torso": 0.803763440860215,
+     "face": 0.25648628613787994,
+     "weapon": 0.7453954496208017,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.8644338118022329,
+     "pauR": 0.6682539682539682,
+     "hair": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.19902912621359223,
+    "legRatio": 0.45145631067961167,
+    "torsoRatio": 0.3883495145631068,
+    "handY": 127.5,
+    "handRel": 1.05625,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -2,
+    "neckOff": 0.28368159203979815,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0.0008841732979664014,
+    "seamN": 1131
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_fc",
+     14
+    ],
+    "legs": [
+     "legs",
+     0
+    ],
+    "arm": 11,
+    "face": [
+     "f_hf",
+     12
+    ]
+   }
+  },
+  {
+   "id": "val80",
+   "fails": [
+    "raccord : face effleure à peine torso (1.6 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 297,
+      "ratio": 0.1875
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 304,
+      "ratio": 0.19240506329113924
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1373,
+      "ratio": 0.46182307433568787
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 674,
+      "ratio": 0.5172678434382195
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 700,
+      "ratio": 0.5355776587605203
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 187,
+      "ratio": 0.04007715387912559
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 24,
+      "ratio": 0.016227180527383367
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 157,
+      "ratio": 0.24303405572755418
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 148,
+      "ratio": 0.22839506172839505
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 90,
+      "ratio": 0.1490066225165563
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 88,
+      "ratio": 0.14545454545454545
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 728,
+      "ratio": 0.9904761904761905
+     }
+    },
+    "vis": {
+     "armL": 0.6287878787878788,
+     "armR": 0.4417721518987342,
+     "legs": 0.47527749747729564,
+     "bootL": 0.9700690713737529,
+     "bootR": 1,
+     "torso": 0.9294899271324475,
+     "face": 0.5016903313049358,
+     "weapon": 0.8406593406593407,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "hair": 1,
+     "hornL": 1,
+     "hornR": 1
+    },
+    "H": 209,
+    "top": 0,
+    "bot": 208,
+    "headRatio": 0.19138755980861244,
+    "legRatio": 0.4449760765550239,
+    "torsoRatio": 0.3923444976076555,
+    "handY": 129,
+    "handRel": 1.0731707317073171,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": 0.01345755693580486,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9843878389482333,
+    "seamBad": 0,
+    "seamN": 727
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_ma",
+     10
+    ],
+    "legs": [
+     "legs2",
+     3
+    ],
+    "arm": 15,
+    "face": [
+     "f_de",
+     6
+    ]
+   }
+  },
+  {
+   "id": "val81",
+   "fails": [
+    "couche : armR caché à 70 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 330,
+      "ratio": 0.22805805114029026
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 287,
+      "ratio": 0.20055904961565338
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1675,
+      "ratio": 0.46143250688705234
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 811,
+      "ratio": 0.5834532374100719
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 864,
+      "ratio": 0.631578947368421
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 242,
+      "ratio": 0.052700348432055746
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 48,
+      "ratio": 0.03234501347708895
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 186,
+      "ratio": 0.2966507177033493
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 180,
+      "ratio": 0.2857142857142857
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 78,
+      "ratio": 0.15789473684210525
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 75,
+      "ratio": 0.15120967741935484
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1192,
+      "ratio": 0.5
+     }
+    },
+    "vis": {
+     "armL": 0.5977885279889427,
+     "armR": 0.3039832285115304,
+     "legs": 0.471900826446281,
+     "bootL": 0.9899280575539569,
+     "bootR": 1,
+     "torso": 0.8503919860627178,
+     "face": 0.1967654986522911,
+     "weapon": 0.7986942328618063,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 0.9904761904761905,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.20192307692307693,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3701923076923077,
+    "handY": 127.5,
+    "handRel": 1.0584415584415585,
+    "asymX": 1.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": 0.2948808425166902,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 719
+   },
+   "P": {
+    "race": "revenant",
+    "torso": [
+     "t_ma",
+     6
+    ],
+    "legs": [
+     "legs",
+     12
+    ],
+    "arm": 4,
+    "face": [
+     "f_re",
+     1
+    ]
+   }
+  },
+  {
+   "id": "val82",
+   "fails": [
+    "anatomie : bras attachés trop haut (-7 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 108,
+      "ratio": 0.06375442739079103
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 83,
+      "ratio": 0.0494047619047619
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1677,
+      "ratio": 0.4325509414495744
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 846,
+      "ratio": 0.6389728096676737
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 859,
+      "ratio": 0.6492819349962207
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 210,
+      "ratio": 0.04668741662961316
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 163,
+      "ratio": 0.09662122110254891
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 75,
+      "ratio": 0.17123287671232876
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 77,
+      "ratio": 0.17381489841986456
+     }
+    },
+    "vis": {
+     "armL": 0.8919716646989374,
+     "armR": 0.8148809523809524,
+     "legs": 0.5132834665978849,
+     "bootL": 0.9788519637462235,
+     "bootR": 1,
+     "torso": 0.9637616718541574,
+     "face": 1,
+     "weapon": 0.8706118355065195,
+     "handL": 1,
+     "handR": 1
+    },
+    "H": 198,
+    "top": 11,
+    "bot": 208,
+    "headRatio": 0.1919191919191919,
+    "legRatio": 0.47474747474747475,
+    "torsoRatio": 0.4090909090909091,
+    "handY": 138.5,
+    "handRel": 1.191358024691358,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -7,
+    "neckOff": -0.6717147044455203,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9771598808341608,
+    "seamBad": 0.0038461538461538464,
+    "seamN": 260
+   },
+   "P": {
+    "race": "dwarf",
+    "torso": [
+     "t_fc",
+     7
+    ],
+    "legs": [
+     "legs2",
+     11
+    ],
+    "arm": 8,
+    "face": [
+     "f_dw",
+     14
+    ]
+   }
+  },
+  {
+   "id": "val84",
+   "fails": [
+    "raccord : beard effleure à peine face (19.4 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 297,
+      "ratio": 0.1877370417193426
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 286,
+      "ratio": 0.18309859154929578
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1702,
+      "ratio": 0.4791666666666667
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 858,
+      "ratio": 0.6610169491525424
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 844,
+      "ratio": 0.6507324595219738
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 196,
+      "ratio": 0.04220499569336779
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 40,
+      "ratio": 0.02812939521800281
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 203,
+      "ratio": 0.3237639553429027
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 196,
+      "ratio": 0.3111111111111111
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 88,
+      "ratio": 0.15827338129496402
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 89,
+      "ratio": 0.16036036036036036
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 988,
+      "ratio": 0.5025432349949135
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 172,
+      "ratio": 0.1939120631341601
+     }
+    },
+    "vis": {
+     "armL": 0.6624525916561315,
+     "armR": 0.5653008962868118,
+     "legs": 0.46565315315315314,
+     "bootL": 0.9961479198767335,
+     "bootR": 1,
+     "torso": 0.7493540051679587,
+     "face": 0.22362869198312235,
+     "weapon": 0.8577777777777778,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 0.94896331738437,
+     "pauR": 0.9746031746031746,
+     "beard": 0.7046223224351748,
+     "hair": 1
+    },
+    "H": 205,
+    "top": 4,
+    "bot": 208,
+    "headRatio": 0.2048780487804878,
+    "legRatio": 0.45365853658536587,
+    "torsoRatio": 0.375609756097561,
+    "handY": 135,
+    "handRel": 1.155844155844156,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": 0.19753501400559514,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 908
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     7
+    ],
+    "legs": [
+     "legs",
+     2
+    ],
+    "arm": 12,
+    "face": [
+     "f_hm",
+     2
+    ]
+   }
+  },
+  {
+   "id": "val85",
+   "fails": [
+    "couche : hair caché à 78 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 132,
+      "ratio": 0.07792207792207792
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 132,
+      "ratio": 0.07857142857142857
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1748,
+      "ratio": 0.36947791164658633
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 898,
+      "ratio": 0.8061041292639138
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 882,
+      "ratio": 0.7989130434782609
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 237,
+      "ratio": 0.052225650066108416
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 120,
+      "ratio": 0.0823045267489712
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 729,
+      "ratio": 0.7210682492581603
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 87,
+      "ratio": 0.1556350626118068
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 89,
+      "ratio": 0.1583629893238434
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1024,
+      "ratio": 0.5208545269582909
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 1054,
+      "ratio": 0.47520288548241657
+     }
+    },
+    "vis": {
+     "armL": 0.8707201889020071,
+     "armR": 0.7779761904761905,
+     "legs": 0.5263157894736842,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.6859850154252974,
+     "face": 0.21604938271604937,
+     "belt": 1,
+     "weapon": 0.8887000849617672,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.21617497456765006,
+     "helm": 1
+    },
+    "H": 208,
+    "top": 1,
+    "bot": 208,
+    "headRatio": 0.20192307692307693,
+    "legRatio": 0.44711538461538464,
+    "torsoRatio": 0.3798076923076923,
+    "handY": 141.5,
+    "handRel": 1.2341772151898733,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -6,
+    "neckOff": -0.17741935483870463,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 1001
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     2
+    ],
+    "legs": [
+     "legs",
+     7
+    ],
+    "arm": 8,
+    "face": [
+     "f_hm",
+     11
+    ]
+   }
+  },
+  {
+   "id": "val88",
+   "fails": [
+    "raccord : beard effleure à peine face (19.3 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 305,
+      "ratio": 0.24053627760252366
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 247,
+      "ratio": 0.1971268954509178
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1960,
+      "ratio": 0.4399551066217733
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 1029,
+      "ratio": 0.777190332326284
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 959,
+      "ratio": 0.7248677248677249
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 179,
+      "ratio": 0.032813932172318976
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 155,
+      "ratio": 0.10938602681721948
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 75,
+      "ratio": 0.16198704103671707
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.1581196581196581
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 767,
+      "ratio": 0.6891284815813118
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 171,
+      "ratio": 0.1927846674182638
+     }
+    },
+    "vis": {
+     "armL": 0.7003154574132492,
+     "armR": 0.547486033519553,
+     "legs": 0.5198653198653199,
+     "bootL": 0.9788519637462235,
+     "bootR": 1,
+     "torso": 0.8403299725022915,
+     "face": 0.4050811573747354,
+     "weapon": 0.8011627906976744,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.552423900789177,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.46534653465346537,
+    "torsoRatio": 0.400990099009901,
+    "handY": 124.5,
+    "handRel": 1.0185185185185186,
+    "asymX": 1.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.1666666666666714,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 987
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     4
+    ],
+    "legs": [
+     "legs2",
+     9
+    ],
+    "arm": 0,
+    "face": [
+     "f_hm",
+     0
+    ]
+   }
+  },
+  {
+   "id": "val92",
+   "fails": [
+    "raccord : beard effleure à peine face (19.4 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 248,
+      "ratio": 0.1603102779573368
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 244,
+      "ratio": 0.1551176096630642
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 532,
+      "ratio": 0.13721949961310292
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 249,
+      "ratio": 0.3136020151133501
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 283,
+      "ratio": 0.35375
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 204,
+      "ratio": 0.04360837964942283
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 175,
+      "ratio": 0.12306610407876231
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 71,
+      "ratio": 0.15334773218142547
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.1581196581196581
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 974,
+      "ratio": 0.5216925549009106
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 172,
+      "ratio": 0.1939120631341601
+     }
+    },
+    "vis": {
+     "armL": 0.7937944408532643,
+     "armR": 0.7412587412587412,
+     "legs": 0.8101624967758576,
+     "bootL": 0.964735516372796,
+     "bootR": 1,
+     "torso": 0.7883710987601539,
+     "face": 0.24472573839662448,
+     "weapon": 0.8474962063732928,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.7034949267192785,
+     "hair": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.20388349514563106,
+    "legRatio": 0.4563106796116505,
+    "torsoRatio": 0.3932038834951456,
+    "handY": 132.5,
+    "handRel": 1.117283950617284,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -2,
+    "neckOff": -0.02888888888890051,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 592
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     14
+    ],
+    "legs": [
+     "legs2",
+     11
+    ],
+    "arm": 9,
+    "face": [
+     "f_hm",
+     2
+    ]
+   }
+  },
+  {
+   "id": "val100",
+   "fails": [
+    "raccord : face effleure à peine torso (1.7 %)",
+    "raccord : beard effleure à peine face (16.2 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 289,
+      "ratio": 0.19986168741355465
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 294,
+      "ratio": 0.2048780487804878
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1690,
+      "ratio": 0.42719919110212334
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 821,
+      "ratio": 0.6325115562403698
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 874,
+      "ratio": 0.6738627602158828
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 233,
+      "ratio": 0.04993570510072867
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 24,
+      "ratio": 0.017278617710583154
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 81,
+      "ratio": 0.16396761133603238
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 71,
+      "ratio": 0.1431451612903226
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 756,
+      "ratio": 0.9379652605459057
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 144,
+      "ratio": 0.16234498308906425
+     }
+    },
+    "vis": {
+     "cape": 0.2854122621564482,
+     "armL": 0.7441217150760719,
+     "armR": 0.5721254355400697,
+     "legs": 0.5139029322548029,
+     "bootL": 0.9961479198767335,
+     "bootR": 1,
+     "torso": 0.8461208744106301,
+     "face": 0.3650107991360691,
+     "weapon": 0.8207720588235294,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.979706877113867,
+     "hair": 1
+    },
+    "H": 204,
+    "top": 5,
+    "bot": 208,
+    "headRatio": 0.20098039215686275,
+    "legRatio": 0.45588235294117646,
+    "torsoRatio": 0.4019607843137255,
+    "handY": 120.5,
+    "handRel": 0.9695121951219512,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.39130434782609314,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 1278
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     10
+    ],
+    "legs": [
+     "legs",
+     15
+    ],
+    "arm": 14,
+    "face": [
+     "f_hm",
+     14
+    ]
+   }
+  },
+  {
+   "id": "val101",
+   "fails": [
+    "couche : armR caché à 69 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 273,
+      "ratio": 0.1887966804979253
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 266,
+      "ratio": 0.18536585365853658
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1469,
+      "ratio": 0.48723051409618573
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 724,
+      "ratio": 0.5284671532846715
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 745,
+      "ratio": 0.5477941176470589
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 186,
+      "ratio": 0.04275862068965517
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 58,
+      "ratio": 0.04090267983074753
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 126,
+      "ratio": 0.1947449768160742
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 146,
+      "ratio": 0.22496147919876733
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 92,
+      "ratio": 0.152317880794702
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 99,
+      "ratio": 0.16363636363636364
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 703,
+      "ratio": 0.9335989375830013
+     }
+    },
+    "vis": {
+     "armL": 0.6265560165975104,
+     "armR": 0.30662020905923343,
+     "legs": 0.45107794361525705,
+     "bootL": 0.9613138686131387,
+     "bootR": 1,
+     "torso": 0.9241379310344827,
+     "face": 0.504231311706629,
+     "weapon": 0.7641509433962265,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "hair": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.20388349514563106,
+    "legRatio": 0.45145631067961167,
+    "torsoRatio": 0.3737864077669903,
+    "handY": 131,
+    "handRel": 1.103896103896104,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -1,
+    "neckOff": -0.3761904761904731,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0.0014641288433382138,
+    "seamN": 683
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     15
+    ],
+    "legs": [
+     "legs2",
+     14
+    ],
+    "arm": 14,
+    "face": [
+     "f_hm",
+     5
+    ]
+   }
+  },
+  {
+   "id": "val121",
+   "fails": [
+    "raccord : beard effleure à peine face (17.4 %)",
+    "couche : armR caché à 69 % par les couches du dessus"
+   ],
+   "keys": [
+    "raccord",
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 237,
+      "ratio": 0.16390041493775934
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 219,
+      "ratio": 0.15261324041811847
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1582,
+      "ratio": 0.4364137931034483
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 801,
+      "ratio": 0.5762589928057554
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 781,
+      "ratio": 0.570906432748538
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 206,
+      "ratio": 0.04911778731521221
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 37,
+      "ratio": 0.026409707351891507
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 153,
+      "ratio": 0.21161825726141079
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 141,
+      "ratio": 0.19583333333333333
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 86,
+      "ratio": 0.14429530201342283
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 82,
+      "ratio": 0.13851351351351351
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 704,
+      "ratio": 0.9578231292517007
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 154,
+      "ratio": 0.17361894024802707
+     }
+    },
+    "vis": {
+     "armL": 0.6286307053941909,
+     "armR": 0.3059233449477352,
+     "legs": 0.5067586206896552,
+     "bootL": 0.9899280575539569,
+     "bootR": 1,
+     "torso": 0.7541726275631855,
+     "face": 0.39900071377587437,
+     "weapon": 0.8260427263479145,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 0.9930555555555556,
+     "beard": 0.9819616685456595,
+     "hair": 1
+    },
+    "H": 201,
+    "top": 8,
+    "bot": 208,
+    "headRatio": 0.20398009950248755,
+    "legRatio": 0.4626865671641791,
+    "torsoRatio": 0.3781094527363184,
+    "handY": 133,
+    "handRel": 1.131578947368421,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": 0.3333333333333286,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 860
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     0
+    ],
+    "legs": [
+     "legs",
+     8
+    ],
+    "arm": 14,
+    "face": [
+     "f_hm",
+     4
+    ]
+   }
+  },
+  {
+   "id": "val138",
+   "fails": [
+    "anatomie : bras attachés trop haut (-10 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 79,
+      "ratio": 0.062302839116719244
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 67,
+      "ratio": 0.053471667996807665
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1376,
+      "ratio": 0.32981783317353786
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 685,
+      "ratio": 0.6149012567324955
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 710,
+      "ratio": 0.6431159420289855
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 256,
+      "ratio": 0.06364992541024365
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 97,
+      "ratio": 0.07190511489992588
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 78,
+      "ratio": 0.13903743315508021
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 78,
+      "ratio": 0.13829787234042554
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 924,
+      "ratio": 0.7817258883248731
+     }
+    },
+    "vis": {
+     "cape": 0.12532299741602068,
+     "armL": 0.8761829652996845,
+     "armR": 0.7486033519553073,
+     "legs": 0.6088207094918504,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.9579811039283939,
+     "face": 0.31504818383988137,
+     "weapon": 0.8030495552731893,
+     "handL": 1,
+     "handR": 1,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.20297029702970298,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.38613861386138615,
+    "handY": 132,
+    "handRel": 1.1153846153846154,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -10,
+    "neckOff": 0.48078431372549346,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 749
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_fc",
+     2
+    ],
+    "legs": [
+     "legs",
+     5
+    ],
+    "arm": 0,
+    "face": [
+     "f_hf",
+     12
+    ]
+   }
+  },
+  {
+   "id": "val139",
+   "fails": [
+    "anatomie : tête décentrée de -6.4 px par rapport au cou"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 190,
+      "ratio": 0.1296043656207367
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 194,
+      "ratio": 0.13857142857142857
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 801,
+      "ratio": 0.22892254929979994
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 412,
+      "ratio": 0.5188916876574308
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 389,
+      "ratio": 0.48625
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 203,
+      "ratio": 0.04388240380458279
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 177,
+      "ratio": 0.11895161290322581
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 61,
+      "ratio": 0.15211970074812967
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 59,
+      "ratio": 0.145679012345679
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 1054,
+      "ratio": 0.5794392523364486
+     }
+    },
+    "vis": {
+     "armL": 0.8287858117326057,
+     "armR": 0.6928571428571428,
+     "legs": 0.7130608745355816,
+     "bootL": 0.964735516372796,
+     "bootR": 1,
+     "torso": 0.8715953307392996,
+     "face": 0.28763440860215056,
+     "weapon": 0.8053007135575942,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.9571192963166575,
+     "hornL": 1,
+     "hornR": 1
+    },
+    "H": 209,
+    "top": 0,
+    "bot": 208,
+    "headRatio": 0.19617224880382775,
+    "legRatio": 0.4449760765550239,
+    "torsoRatio": 0.3923444976076555,
+    "handY": 129.5,
+    "handRel": 1.079268292682927,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -5,
+    "neckOff": -6.381132372627775,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9913294797687862,
+    "seamBad": 0,
+    "seamN": 636
+   },
+   "P": {
+    "race": "demon",
+    "torso": [
+     "t_fc",
+     12
+    ],
+    "legs": [
+     "legs2",
+     4
+    ],
+    "arm": 10,
+    "face": [
+     "f_de",
+     13
+    ]
+   }
+  },
+  {
+   "id": "val149",
+   "fails": [
+    "raccord : beard effleure à peine face (19.6 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 166,
+      "ratio": 0.1204644412191582
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 176,
+      "ratio": 0.12781408859840232
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1393,
+      "ratio": 0.47836538461538464
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 687,
+      "ratio": 0.49424460431654677
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 706,
+      "ratio": 0.5060931899641578
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 172,
+      "ratio": 0.038298819861946116
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 158,
+      "ratio": 0.1113460183227625
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 633,
+      "ratio": 0.7112359550561798
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 73,
+      "ratio": 0.16666666666666666
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 66,
+      "ratio": 0.1489841986455982
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 955,
+      "ratio": 0.5050237969328397
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 174,
+      "ratio": 0.19616685456595265
+     }
+    },
+    "vis": {
+     "armL": 0.8265602322206096,
+     "armR": 0.7552650689905592,
+     "legs": 0.42445054945054944,
+     "bootL": 0.9683453237410072,
+     "bootR": 1,
+     "torso": 0.6214651525272767,
+     "face": 0.24031007751937986,
+     "belt": 1,
+     "weapon": 0.7891156462585034,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.7046223224351748,
+     "hair": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.400990099009901,
+    "handY": 127.5,
+    "handRel": 1.0555555555555556,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.22222222222222854,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 845
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     13
+    ],
+    "legs": [
+     "legs2",
+     10
+    ],
+    "arm": 2,
+    "face": [
+     "f_hm",
+     9
+    ]
+   }
+  },
+  {
+   "id": "val151",
+   "fails": [
+    "couche : armR caché à 71 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 226,
+      "ratio": 0.15618521078092606
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 200,
+      "ratio": 0.13976240391334732
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1332,
+      "ratio": 0.4417910447761194
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 657,
+      "ratio": 0.5096974398758728
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 675,
+      "ratio": 0.533175355450237
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 108,
+      "ratio": 0.025245441795231416
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 117,
+      "ratio": 0.0702280912364946
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 199,
+      "ratio": 0.3109375
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 198,
+      "ratio": 0.3055555555555556
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 91,
+      "ratio": 0.14152410575427682
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 94,
+      "ratio": 0.14873417721518986
+     }
+    },
+    "vis": {
+     "armL": 0.6579129232895646,
+     "armR": 0.2941998602375961,
+     "legs": 0.5223880597014925,
+     "bootL": 0.9612102404965089,
+     "bootR": 1,
+     "torso": 0.8798503973819541,
+     "face": 1,
+     "weapon": 0.8554327808471455,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1
+    },
+    "H": 204,
+    "top": 5,
+    "bot": 208,
+    "headRatio": 0.21568627450980393,
+    "legRatio": 0.45588235294117646,
+    "torsoRatio": 0.3872549019607843,
+    "handY": 132,
+    "handRel": 1.1139240506329113,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": 0.08444308383081989,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 603
+   },
+   "P": {
+    "race": "beast",
+    "torso": [
+     "t_fa",
+     7
+    ],
+    "legs": [
+     "legs2",
+     14
+    ],
+    "arm": 4,
+    "face": [
+     "f_be",
+     11
+    ]
+   }
+  },
+  {
+   "id": "val155",
+   "fails": [
+    "anatomie : bras attachés trop haut (-7 px de la ligne d'épaules)"
+   ],
+   "keys": [
+    "anatomie"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 95,
+      "ratio": 0.06969919295671313
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 109,
+      "ratio": 0.07950401167031364
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1327,
+      "ratio": 0.28049038258296344
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 675,
+      "ratio": 0.7767548906789413
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 678,
+      "ratio": 0.7784156142365097
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 235,
+      "ratio": 0.052245442418852824
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 155,
+      "ratio": 0.11489992587101557
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 894,
+      "ratio": 0.7400662251655629
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 80,
+      "ratio": 0.14311270125223613
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 80,
+      "ratio": 0.1423487544483986
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 999,
+      "ratio": 0.4046172539489672
+     }
+    },
+    "vis": {
+     "armL": 0.871606749816581,
+     "armR": 0.7461706783369803,
+     "legs": 0.6119213696892835,
+     "bootL": 0.9700805523590333,
+     "bootR": 1,
+     "torso": 0.6836371720764784,
+     "face": 0.25945144551519644,
+     "belt": 1,
+     "weapon": 0.836676217765043,
+     "handL": 1,
+     "handR": 1,
+     "hair": 1
+    },
+    "H": 206,
+    "top": 3,
+    "bot": 208,
+    "headRatio": 0.19902912621359223,
+    "legRatio": 0.45145631067961167,
+    "torsoRatio": 0.3932038834951456,
+    "handY": 130.5,
+    "handRel": 1.0925925925925926,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -7,
+    "neckOff": -0.3816742944317326,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 899
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_fc",
+     7
+    ],
+    "legs": [
+     "legs",
+     7
+    ],
+    "arm": 1,
+    "face": [
+     "f_hf",
+     11
+    ]
+   }
+  },
+  {
+   "id": "val161",
+   "fails": [
+    "raccord : face effleure à peine torso (1.3 %)",
+    "couche : armR caché à 74 % par les couches du dessus"
+   ],
+   "keys": [
+    "raccord",
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 296,
+      "ratio": 0.19146183699870634
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 305,
+      "ratio": 0.19728331177231564
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1488,
+      "ratio": 0.5314285714285715
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 741,
+      "ratio": 0.5708782742681048
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 747,
+      "ratio": 0.5759444872783346
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 185,
+      "ratio": 0.03964852121731676
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 24,
+      "ratio": 0.01335559265442404
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 908,
+      "ratio": 0.7223548130469372
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 181,
+      "ratio": 0.2886762360446571
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 164,
+      "ratio": 0.26031746031746034
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 87,
+      "ratio": 0.1556350626118068
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 88,
+      "ratio": 0.15658362989323843
+     }
+    },
+    "vis": {
+     "back": 0.6730935875216638,
+     "armL": 0.6086675291073739,
+     "armR": 0.25614489003880986,
+     "legs": 0.3092857142857143,
+     "bootL": 0.9961479198767335,
+     "bootR": 1,
+     "torso": 0.7263180454350622,
+     "face": 0.9988870339454646,
+     "belt": 1,
+     "weapon": 0.7762906309751434,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1
+    },
+    "H": 203,
+    "top": 6,
+    "bot": 208,
+    "headRatio": 0.21182266009852216,
+    "legRatio": 0.458128078817734,
+    "torsoRatio": 0.4039408866995074,
+    "handY": 125.5,
+    "handRel": 1.0304878048780488,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.39130434782609314,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 0.9946808510638298,
+    "seamBad": 0,
+    "seamN": 952
+   },
+   "P": {
+    "race": "scaled",
+    "torso": [
+     "t_ma",
+     10
+    ],
+    "legs": [
+     "legs2",
+     2
+    ],
+    "arm": 5,
+    "face": [
+     "f_sc",
+     5
+    ]
+   }
+  },
+  {
+   "id": "val163",
+   "fails": [
+    "raccord : pauR effleure à peine torso (4.8 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 33,
+      "ratio": 0.027385892116182572
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 37,
+      "ratio": 0.030807660283097418
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1683,
+      "ratio": 0.47395099971838917
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 780,
+      "ratio": 0.5756457564575646
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 903,
+      "ratio": 0.6524566473988439
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 143,
+      "ratio": 0.03729786124152321
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 146,
+      "ratio": 0.08093126385809313
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 34,
+      "ratio": 0.057432432432432436
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 29,
+      "ratio": 0.048494983277591976
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 79,
+      "ratio": 0.14234234234234233
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 82,
+      "ratio": 0.1493624772313297
+     }
+    },
+    "vis": {
+     "back": 0.5131233595800525,
+     "armL": 0.812448132780083,
+     "armR": 0.5445462114904246,
+     "legs": 0.3976344691636159,
+     "bootL": 0.9867158671586715,
+     "bootR": 0.9472543352601156,
+     "torso": 0.9340114762649974,
+     "face": 0.9972283813747228,
+     "weapon": 0.8847314423657212,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1
+    },
+    "H": 204,
+    "top": 5,
+    "bot": 208,
+    "headRatio": 0.21568627450980393,
+    "legRatio": 0.45098039215686275,
+    "torsoRatio": 0.39215686274509803,
+    "handY": 128.5,
+    "handRel": 1.06875,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": 2,
+    "neckOff": -0.30714285714286405,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 864
+   },
+   "P": {
+    "race": "beast",
+    "torso": [
+     "t_fc",
+     10
+    ],
+    "legs": [
+     "legs",
+     10
+    ],
+    "arm": 11,
+    "face": [
+     "f_be",
+     15
+    ]
+   }
+  },
+  {
+   "id": "val169",
+   "fails": [
+    "raccord : beard effleure à peine face (19.4 %)"
+   ],
+   "keys": [
+    "raccord"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 132,
+      "ratio": 0.09022556390977443
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 189,
+      "ratio": 0.1293634496919918
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 2177,
+      "ratio": 0.48866442199775534
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 1163,
+      "ratio": 0.7794906166219839
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 1102,
+      "ratio": 0.7410894418291862
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 213,
+      "ratio": 0.041056283731688514
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 159,
+      "ratio": 0.11228813559322035
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 84,
+      "ratio": 0.1640625
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 77,
+      "ratio": 0.15247524752475247
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 755,
+      "ratio": 0.9367245657568238
+     },
+     "beard|face": {
+      "gap": 0,
+      "o": 172,
+      "ratio": 0.1939120631341601
+     }
+    },
+    "vis": {
+     "armL": 0.8523581681476419,
+     "armR": 0.7118412046543463,
+     "legs": 0.46352413019079686,
+     "bootL": 0.9410187667560321,
+     "bootR": 1,
+     "torso": 0.8357748650732459,
+     "face": 0.3580508474576271,
+     "weapon": 0.8069868995633188,
+     "handL": 1,
+     "handR": 1,
+     "beard": 0.979706877113867,
+     "hair": 1
+    },
+    "H": 205,
+    "top": 4,
+    "bot": 208,
+    "headRatio": 0.2048780487804878,
+    "legRatio": 0.4585365853658537,
+    "torsoRatio": 0.3951219512195122,
+    "handY": 130.5,
+    "handRel": 1.0925925925925926,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -4,
+    "neckOff": -0.6643835616438309,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 835
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     1
+    ],
+    "legs": [
+     "legs2",
+     9
+    ],
+    "arm": 3,
+    "face": [
+     "f_hm",
+     7
+    ]
+   }
+  },
+  {
+   "id": "val178",
+   "fails": [
+    "couche : hair caché à 69 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 29,
+      "ratio": 0.02104499274310595
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 35,
+      "ratio": 0.025417574437182282
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1100,
+      "ratio": 0.40381791483113066
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 548,
+      "ratio": 0.4919210053859964
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 552,
+      "ratio": 0.5
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 208,
+      "ratio": 0.05693950177935943
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 78,
+      "ratio": 0.05446927374301676
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 86,
+      "ratio": 0.1532976827094474
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 88,
+      "ratio": 0.15602836879432624
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 910,
+      "ratio": 0.8641975308641975
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 816,
+      "ratio": 0.7465690759377859
+     }
+    },
+    "vis": {
+     "armL": 0.9165457184325109,
+     "armR": 0.7276688453159041,
+     "legs": 0.5198237885462555,
+     "bootL": 0.9712746858168761,
+     "bootR": 1,
+     "torso": 0.9635915685737749,
+     "face": 0.26606145251396646,
+     "weapon": 0.8423280423280424,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.3076923076923077,
+     "helm": 1
+    },
+    "H": 205,
+    "top": 4,
+    "bot": 208,
+    "headRatio": 0.2,
+    "legRatio": 0.45365853658536587,
+    "torsoRatio": 0.3804878048780488,
+    "handY": 132,
+    "handRel": 1.1153846153846154,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -1,
+    "neckOff": 0.5493451392731856,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 624
+   },
+   "P": {
+    "race": "elf",
+    "torso": [
+     "t_fc",
+     0
+    ],
+    "legs": [
+     "legs2",
+     0
+    ],
+    "arm": 2,
+    "face": [
+     "f_el",
+     11
+    ]
+   }
+  },
+  {
+   "id": "val181",
+   "fails": [
+    "couche : armR caché à 68 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 242,
+      "ratio": 0.15653298835705046
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 226,
+      "ratio": 0.1461836998706339
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1367,
+      "ratio": 0.37710344827586206
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 689,
+      "ratio": 0.5525260625501203
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 678,
+      "ratio": 0.5494327390599676
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 206,
+      "ratio": 0.04911778731521221
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 37,
+      "ratio": 0.026676279740447006
+     },
+     "pauL|torso": {
+      "gap": 0,
+      "o": 156,
+      "ratio": 0.27225130890052357
+     },
+     "pauR|torso": {
+      "gap": 0,
+      "o": 161,
+      "ratio": 0.2819614711033275
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 72,
+      "ratio": 0.145748987854251
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 79,
+      "ratio": 0.1592741935483871
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 828,
+      "ratio": 0.80859375
+     }
+    },
+    "vis": {
+     "armL": 0.6824062095730918,
+     "armR": 0.3188874514877102,
+     "legs": 0.5660689655172414,
+     "bootL": 0.9815557337610264,
+     "bootR": 1,
+     "torso": 0.9155937052932761,
+     "face": 0.4030281182408075,
+     "weapon": 0.8539244186046512,
+     "handL": 1,
+     "handR": 1,
+     "pauL": 1,
+     "pauR": 1,
+     "hair": 1
+    },
+    "H": 204,
+    "top": 5,
+    "bot": 208,
+    "headRatio": 0.20098039215686275,
+    "legRatio": 0.45588235294117646,
+    "torsoRatio": 0.37254901960784315,
+    "handY": 131.5,
+    "handRel": 1.111842105263158,
+    "asymX": 0.5,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": 0.22549019607842524,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 719
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_ma",
+     0
+    ],
+    "legs": [
+     "legs",
+     8
+    ],
+    "arm": 5,
+    "face": [
+     "f_hm",
+     0
+    ]
+   }
+  },
+  {
+   "id": "val192",
+   "fails": [
+    "couche : hair caché à 83 % par les couches du dessus"
+   ],
+   "keys": [
+    "couche"
+   ],
+   "M": {
+    "pairs": {
+     "armL|torso": {
+      "gap": 0,
+      "o": 232,
+      "ratio": 0.14996767937944408
+     },
+     "armR|torso": {
+      "gap": 0,
+      "o": 229,
+      "ratio": 0.1455816910362365
+     },
+     "legs|boots": {
+      "gap": 0,
+      "o": 1257,
+      "ratio": 0.2656943563728599
+     },
+     "bootL|legs": {
+      "gap": 0,
+      "o": 652,
+      "ratio": 0.7808383233532934
+     },
+     "bootR|legs": {
+      "gap": 0,
+      "o": 653,
+      "ratio": 0.779236276849642
+     },
+     "torso|legs": {
+      "gap": 0,
+      "o": 229,
+      "ratio": 0.04851694915254237
+     },
+     "face|torso": {
+      "gap": 0,
+      "o": 195,
+      "ratio": 0.13761467889908258
+     },
+     "belt|torso": {
+      "gap": 0,
+      "o": 503,
+      "ratio": 0.9805068226120858
+     },
+     "handL|armL": {
+      "gap": 0,
+      "o": 71,
+      "ratio": 0.15334773218142547
+     },
+     "handR|armR": {
+      "gap": 0,
+      "o": 74,
+      "ratio": 0.1581196581196581
+     },
+     "hair|face": {
+      "gap": 0,
+      "o": 704,
+      "ratio": 0.9578231292517007
+     },
+     "helm|face": {
+      "gap": 0,
+      "o": 795,
+      "ratio": 0.727355901189387
+     }
+    },
+    "vis": {
+     "armL": 0.8041370394311571,
+     "armR": 0.7507946598855689,
+     "legs": 0.6837877827097865,
+     "bootL": 0.9425149700598803,
+     "bootR": 1,
+     "torso": 0.8343220338983051,
+     "face": 0.35003528581510235,
+     "belt": 1,
+     "weapon": 0.8474962063732928,
+     "handL": 1,
+     "handR": 1,
+     "hair": 0.17142857142857143,
+     "helm": 1
+    },
+    "H": 202,
+    "top": 7,
+    "bot": 208,
+    "headRatio": 0.2079207920792079,
+    "legRatio": 0.4603960396039604,
+    "torsoRatio": 0.40594059405940597,
+    "handY": 132.5,
+    "handRel": 1.1158536585365855,
+    "asymX": 0,
+    "asymY": 0,
+    "shoulderGap": -3,
+    "neckOff": -0.5266996395339021,
+    "semi": 0,
+    "isolated": 0,
+    "edgeDark": 1,
+    "seamBad": 0,
+    "seamN": 813
+   },
+   "P": {
+    "race": "human",
+    "torso": [
+     "t_mc",
+     7
+    ],
+    "legs": [
+     "legs",
+     7
+    ],
+    "arm": 9,
+    "face": [
+     "f_hm",
+     13
+    ]
+   }
+  }
+ ]
+}
